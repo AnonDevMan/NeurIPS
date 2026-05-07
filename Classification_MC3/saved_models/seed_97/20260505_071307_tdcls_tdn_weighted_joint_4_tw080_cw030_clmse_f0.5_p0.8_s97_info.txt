@@ -1,0 +1,169 @@
+best_epoch: 19
+total_epochs: 20
+best_val_rmse: 15.049225
+
+=== run_summary ===
+timestamp: 2026-05-05 07:23:59
+cwd: C:\Users\sarab\Documents\GitHub\TDRareEventPrediction\Classification_MC3
+script: tdn_weighted.py
+python: C:\Users\sarab\AppData\Local\Programs\Python\Python313\python.exe
+run_name: tdc_tdn_weighted_08_fd003_partial_s97
+params_path: results\run_logs_fd003\seed_97\20260505_071305_365005_tdc_tdn_weighted_08_fd003_partial_s97_params.txt
+args:
+  batch_size: 64
+  class_mc_loss: mse
+  dataset: FD003
+  epochs: 20
+  full_traj_percentage: 0.5
+  gamma: 0.995
+  lambda_class: 5000.0
+  lambda_rul: 1.0
+  learning_rate: 0.001
+  model_dir: saved_models\seed_97
+  n_steps: 4
+  partial_traj_ratio: 0.8
+  print_confusion_matrix: False
+  rul_cap: 125
+  seed: 97
+  stride: 1
+  test_path: ./Data/FD003-test_with_FMlabel.csv
+  train_path: ./Data/FD003-train_with_FMlabel.csv
+  true_class_weight: 0.3
+  true_rul_weight: 0.8
+  window_size: 30
+true_weights:
+  true_rul_weight: 0.8
+  true_class_weight: 0.3
+metrics:
+  last_window_accuracy: 0.86
+  last_window_f1: 0.86
+  last_window_rmse: 17.049428551010607
+  last_window_rmse_raw: 18.6371244355604
+  last_window_s_score: 833.4630737304688
+  last_window_s_score_raw: 894.964599609375
+  num_engines: 100
+  rul_cap: 125
+  test_accuracy: 0.9414427570093458
+  test_f1: 0.9414148120544151
+  test_rmse: 16.08924675315735
+extra:
+  model_name: 20260505_071307_tdcls_tdn_weighted_joint_4_tw080_cw030_clmse_f0.5_p0.8_s97
+  dataset: FD003
+  rul_cap: 125
+  best_model_path: saved_models\seed_97\20260505_071307_tdcls_tdn_weighted_joint_4_tw080_cw030_clmse_f0.5_p0.8_s97.pth
+run_log_path: results\run_logs_fd003\seed_97\20260505_071305_365005_tdc_tdn_weighted_08_fd003_partial_s97.log
+---- run_log_start ----
+Running weighted TD(n) algorithm with joint RUL/classification training
+Using window_length=34 (window_size + effective_n_steps) for training/validation.
+ENGINE-WISE split: Training engines: 80, Validation engines: 20
+Training windows: 15227, Validation windows: 4223
+Train Data Shape: (15227, 34, 15)
+Train RUL Targets Shape: (15227, 34)
+Train Class Targets Shape: (15227, 34)
+Val Data Shape: (4223, 34, 15)
+Val RUL Targets Shape: (4223, 34)
+Val Class Targets Shape: (4223, 34)
+Number of classes: 2
+Training weighted TD(4) joint RUL/classification model...
+Using device: cuda
+Epoch [1/20] RUL Loss: 1404.7592 (TD: 1152.0507, MC: 1467.9363), Class Loss: 0.1219 (TD: 0.0649, MC: 0.2550)
+Val RUL RMSE: 21.3144, Val Class Acc: 0.9723, Prec: 0.9739, Rec: 0.9723, F1: 0.9724
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 21.3144 at epoch 1/20
+Epoch [2/20] RUL Loss: 502.5691 (TD: 851.0131, MC: 415.4581), Class Loss: 0.1003 (TD: 0.0509, MC: 0.2154)
+Val RUL RMSE: 20.5028, Val Class Acc: 1.0000, Prec: 1.0000, Rec: 1.0000, F1: 1.0000
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 20.5028 at epoch 2/20
+Epoch [3/20] RUL Loss: 470.6760 (TD: 832.7166, MC: 380.1658), Class Loss: 0.0997 (TD: 0.0508, MC: 0.2139)
+Val RUL RMSE: 19.3313, Val Class Acc: 0.9763, Prec: 0.9775, Rec: 0.9763, F1: 0.9764
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 19.3313 at epoch 3/20
+Epoch [4/20] RUL Loss: 448.7604 (TD: 819.4334, MC: 356.0922), Class Loss: 0.1010 (TD: 0.0524, MC: 0.2146)
+Val RUL RMSE: 19.0755, Val Class Acc: 0.7919, Prec: 0.8484, Rec: 0.7919, F1: 0.7762
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 19.0755 at epoch 4/20
+Epoch [5/20] RUL Loss: 435.1985 (TD: 819.5771, MC: 339.1039), Class Loss: 0.0995 (TD: 0.0508, MC: 0.2131)
+Val RUL RMSE: 18.2871, Val Class Acc: 1.0000, Prec: 1.0000, Rec: 1.0000, F1: 1.0000
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 18.2871 at epoch 5/20
+Epoch [6/20] RUL Loss: 419.2856 (TD: 808.0928, MC: 322.0838), Class Loss: 0.0991 (TD: 0.0505, MC: 0.2126)
+Val RUL RMSE: 18.0897, Val Class Acc: 0.9879, Prec: 0.9882, Rec: 0.9879, F1: 0.9879
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 18.0897 at epoch 6/20
+Epoch [7/20] RUL Loss: 403.7514 (TD: 803.0776, MC: 303.9198), Class Loss: 0.0991 (TD: 0.0507, MC: 0.2121)
+Val RUL RMSE: 18.0128, Val Class Acc: 0.9844, Prec: 0.9849, Rec: 0.9844, F1: 0.9844
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 18.0128 at epoch 7/20
+Epoch [8/20] RUL Loss: 400.3482 (TD: 803.8987, MC: 299.4606), Class Loss: 0.0992 (TD: 0.0508, MC: 0.2122)
+Val RUL RMSE: 19.1935, Val Class Acc: 0.9872, Prec: 0.9876, Rec: 0.9872, F1: 0.9872
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Epoch [9/20] RUL Loss: 384.9516 (TD: 798.8312, MC: 281.4817), Class Loss: 0.0979 (TD: 0.0498, MC: 0.2100)
+Val RUL RMSE: 17.4903, Val Class Acc: 0.9761, Prec: 0.9773, Rec: 0.9761, F1: 0.9761
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 17.4903 at epoch 9/20
+Epoch [10/20] RUL Loss: 374.7379 (TD: 792.2743, MC: 270.3538), Class Loss: 0.0979 (TD: 0.0500, MC: 0.2096)
+Val RUL RMSE: 16.0882, Val Class Acc: 1.0000, Prec: 1.0000, Rec: 1.0000, F1: 1.0000
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 16.0882 at epoch 10/20
+Epoch [11/20] RUL Loss: 365.0433 (TD: 788.0619, MC: 259.2886), Class Loss: 0.0981 (TD: 0.0501, MC: 0.2100)
+Val RUL RMSE: 16.6064, Val Class Acc: 0.9893, Prec: 0.9896, Rec: 0.9893, F1: 0.9894
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Epoch [12/20] RUL Loss: 353.2435 (TD: 780.6025, MC: 246.4037), Class Loss: 0.0973 (TD: 0.0499, MC: 0.2080)
+Val RUL RMSE: 15.4716, Val Class Acc: 1.0000, Prec: 1.0000, Rec: 1.0000, F1: 1.0000
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 15.4716 at epoch 12/20
+Epoch [13/20] RUL Loss: 357.9620 (TD: 786.5670, MC: 250.8107), Class Loss: 0.0979 (TD: 0.0505, MC: 0.2086)
+Val RUL RMSE: 18.4630, Val Class Acc: 0.9931, Prec: 0.9932, Rec: 0.9931, F1: 0.9931
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Epoch [14/20] RUL Loss: 341.5452 (TD: 776.2704, MC: 232.8639), Class Loss: 0.0971 (TD: 0.0498, MC: 0.2074)
+Val RUL RMSE: 15.6944, Val Class Acc: 1.0000, Prec: 1.0000, Rec: 1.0000, F1: 1.0000
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Epoch [15/20] RUL Loss: 323.8648 (TD: 765.0664, MC: 213.5644), Class Loss: 0.0979 (TD: 0.0505, MC: 0.2085)
+Val RUL RMSE: 16.1112, Val Class Acc: 0.9929, Prec: 0.9930, Rec: 0.9929, F1: 0.9929
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Epoch [16/20] RUL Loss: 312.9161 (TD: 757.9224, MC: 201.6645), Class Loss: 0.0976 (TD: 0.0505, MC: 0.2077)
+Val RUL RMSE: 15.2878, Val Class Acc: 1.0000, Prec: 1.0000, Rec: 1.0000, F1: 1.0000
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 15.2878 at epoch 16/20
+Epoch [17/20] RUL Loss: 309.2077 (TD: 754.9564, MC: 197.7706), Class Loss: 0.0974 (TD: 0.0502, MC: 0.2077)
+Val RUL RMSE: 15.1585, Val Class Acc: 0.9934, Prec: 0.9935, Rec: 0.9934, F1: 0.9934
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 15.1585 at epoch 17/20
+Epoch [18/20] RUL Loss: 313.2204 (TD: 758.1852, MC: 201.9792), Class Loss: 0.0972 (TD: 0.0500, MC: 0.2073)
+Val RUL RMSE: 15.0958, Val Class Acc: 0.9901, Prec: 0.9903, Rec: 0.9901, F1: 0.9901
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 15.0958 at epoch 18/20
+Epoch [19/20] RUL Loss: 297.9249 (TD: 747.2200, MC: 185.6012), Class Loss: 0.0966 (TD: 0.0497, MC: 0.2060)
+Val RUL RMSE: 15.0492, Val Class Acc: 0.9938, Prec: 0.9939, Rec: 0.9938, F1: 0.9938
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Best Model Saved with RMSE: 15.0492 at epoch 19/20
+Epoch [20/20] RUL Loss: 297.7932 (TD: 745.7809, MC: 185.7963), Class Loss: 0.0964 (TD: 0.0496, MC: 0.2056)
+Val RUL RMSE: 17.0757, Val Class Acc: 0.9967, Prec: 0.9967, Rec: 0.9967, F1: 0.9967
+State counts - Terminal: 80, Near-terminal: 60828, Normal: 15227
+Loaded best model with validation RMSE: 15.0492 from epoch 19/20
+
+Evaluating on test set...
+Test RUL RMSE: 16.0892
+Test Class Accuracy: 0.9414
+Test Class Precision: 0.9414
+Test Class Recall: 0.9414
+Test Class F1-Score: 0.9414
+Test Confusion Matrix:
+[[4703  413]
+ [ 389 8191]]
+
+============================================================
+LAST-WINDOW EVALUATION (Final Window Per Engine)
+============================================================
+Benchmark RUL cap/Rmax: 125
+Benchmark capped RMSE: 17.0494
+Benchmark capped S-Score: 833.4631
+Raw RUL RMSE (uncapped reference): 18.6371
+Raw RUL S-Score (uncapped reference): 894.9646
+Last-window Classification Accuracy: 0.8600
+Last-window Classification F1: 0.8600
+Number of test engines: 100
+============================================================
+Weighted TD(4) joint training completed with config: Namespace(dataset='FD003', train_path='./Data/FD003-train_with_FMlabel.csv', test_path='./Data/FD003-test_with_FMlabel.csv', n_steps=4, window_size=30, stride=1, gamma=0.995, true_rul_weight=0.8, true_class_weight=0.3, class_mc_loss='mse', epochs=20, batch_size=64, learning_rate=0.001, lambda_rul=1.0, lambda_class=5000.0, seed=97, model_dir='saved_models\\seed_97', print_confusion_matrix=False, rul_cap=125, full_traj_percentage=0.5, partial_traj_ratio=0.8)
+
+---- run_log_end ----

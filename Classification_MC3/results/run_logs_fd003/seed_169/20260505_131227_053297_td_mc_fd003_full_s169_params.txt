@@ -1,0 +1,4 @@
+timestamp: 2026-05-05 13:12:27
+cwd: C:\Users\sarab\Documents\GitHub\TDRareEventPrediction\Classification_MC3
+command:
+C:\Users\sarab\AppData\Local\Programs\Python\Python313\python.exe TD\mc_algorithm.py --dataset FD003 --epochs 20 --batch_size 64 --lr 0.001 --full_traj_percentage 1.0 --partial_traj_ratio 0.0 --seed 169 --num_experiments 1 --window_length 30 --rul_cap 125 --model_dir saved_models\seed_169

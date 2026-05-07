@@ -1,0 +1,119 @@
+best_epoch: 11
+total_epochs: 20
+best_val_rmse: 10.912764
+
+=== run_summary ===
+timestamp: 2026-05-05 08:39:40
+cwd: C:\Users\sarab\Documents\GitHub\TDRareEventPrediction\Classification_MC3
+script: tdn_weighted.py
+python: C:\Users\sarab\AppData\Local\Programs\Python\Python313\python.exe
+run_name: td_tdn_weighted_08_fd003_full_s121
+params_path: results\run_logs_fd003\seed_121\20260505_082958_630296_td_tdn_weighted_08_fd003_full_s121_params.txt
+args:
+  batch_size: 64
+  dataset: FD003
+  engine_wise_split: True
+  epochs: 20
+  full_traj_percentage: 1.0
+  gamma: 0.995
+  learning_rate: 0.001
+  model_dir: saved_models\seed_121
+  n_steps: 4
+  partial_traj_ratio: 0.0
+  rul_cap: 125
+  seed: 121
+  test_eval_interval: 5
+  true_rul_weight: 0.8
+  val_on_testing: False
+  window_size: 30
+true_weights:
+  true_rul_weight: 0.8
+  true_class_weight: N/A
+metrics:
+  last_window_rmse: 13.142165230965855
+  last_window_rmse_raw: 15.104643434914259
+  last_window_s_score: 391.8131408691406
+  last_window_s_score_raw: 447.421630859375
+  num_engines: 100
+  rul_cap: 125
+extra:
+  model_name: 20260505_083000_td_tdn_weighted_4_w080_FD003_f1.0_p0.0_s121
+  dataset: FD003
+  rul_cap: 125
+  best_model_path: saved_models\seed_121\20260505_083000_td_tdn_weighted_4_w080_FD003_f1.0_p0.0_s121.pth
+run_log_path: results\run_logs_fd003\seed_121\20260505_082958_630296_td_tdn_weighted_08_fd003_full_s121.log
+---- run_log_start ----
+Running weighted TD(n) algorithm
+Using ENGINE-WISE split: Training engines: 80, Validation engines: 20
+Processed Train Data Shape (after split): (17089, 34, 15)
+Processed Train Targets Shape (after split): (17089, 34)
+Processed Val Data Shape (after split): (4731, 34, 15)
+Processed Val Targets Shape (after split): (4731, 34)
+Test Data Shape: (16596, 16)
+True RUL Shape: (100,)
+Using device: cuda
+Using device: cuda
+Epoch [1/20] Weighted Loss: 190.8862 (TD: 136.0868, MC: 204.5860), Val RMSE: 16.5521
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Best Model Saved with Val RMSE: 16.5521 at epoch 1/20
+Epoch [2/20] Weighted Loss: 81.6826 (TD: 82.7297, MC: 81.4208), Val RMSE: 19.1060
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [3/20] Weighted Loss: 71.7673 (TD: 79.1423, MC: 69.9236), Val RMSE: 14.7578
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Best Model Saved with Val RMSE: 14.7578 at epoch 3/20
+Epoch [4/20] Weighted Loss: 64.0019 (TD: 77.0096, MC: 60.7500), Val RMSE: 27.8892
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [5/20] Weighted Loss: 64.3733 (TD: 76.6810, MC: 61.2964), Val RMSE: 21.9176
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+[Test Eval] Epoch 5: RMSE=24.1275, S-Score=2944.1897
+Epoch [6/20] Weighted Loss: 57.8857 (TD: 75.7278, MC: 53.4251), Val RMSE: 23.9467
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [7/20] Weighted Loss: 57.6662 (TD: 74.6940, MC: 53.4093), Val RMSE: 13.3869
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Best Model Saved with Val RMSE: 13.3869 at epoch 7/20
+Epoch [8/20] Weighted Loss: 50.6927 (TD: 72.7397, MC: 45.1810), Val RMSE: 11.7884
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Best Model Saved with Val RMSE: 11.7884 at epoch 8/20
+Epoch [9/20] Weighted Loss: 49.8200 (TD: 72.0247, MC: 44.2688), Val RMSE: 14.4164
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [10/20] Weighted Loss: 49.0635 (TD: 72.1159, MC: 43.3004), Val RMSE: 12.5292
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+[Test Eval] Epoch 10: RMSE=15.3536, S-Score=561.3859
+Epoch [11/20] Weighted Loss: 45.9516 (TD: 70.5790, MC: 39.7948), Val RMSE: 10.9128
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Best Model Saved with Val RMSE: 10.9128 at epoch 11/20
+Epoch [12/20] Weighted Loss: 45.2899 (TD: 70.6694, MC: 38.9451), Val RMSE: 13.0308
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [13/20] Weighted Loss: 44.0080 (TD: 69.8671, MC: 37.5432), Val RMSE: 14.0750
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [14/20] Weighted Loss: 44.2786 (TD: 70.0744, MC: 37.8297), Val RMSE: 14.4336
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [15/20] Weighted Loss: 42.8121 (TD: 69.9777, MC: 36.0207), Val RMSE: 13.3890
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+[Test Eval] Epoch 15: RMSE=14.6215, S-Score=429.8410
+Epoch [16/20] Weighted Loss: 44.1394 (TD: 70.4190, MC: 37.5696), Val RMSE: 12.3912
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [17/20] Weighted Loss: 40.8104 (TD: 68.7779, MC: 33.8185), Val RMSE: 12.9927
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [18/20] Weighted Loss: 40.1530 (TD: 68.7850, MC: 32.9951), Val RMSE: 11.4796
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [19/20] Weighted Loss: 39.3090 (TD: 68.5676, MC: 31.9944), Val RMSE: 15.1932
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+Epoch [20/20] Weighted Loss: 38.6580 (TD: 68.4660, MC: 31.2060), Val RMSE: 11.4468
+State counts - Terminal: 1200, Near-terminal: 67476, Normal: 16769
+[Test Eval] Epoch 20: RMSE=12.8773, S-Score=242.8077
+Loaded best model with Val RMSE: 10.9128 from epoch 11/20
+
+============================================================
+LAST-WINDOW EVALUATION (Final Window Per Engine)
+============================================================
+Benchmark RUL cap/Rmax: 125
+Benchmark capped RMSE: 13.1422
+Benchmark capped S-Score: 391.8131
+Raw NASA RMSE (uncapped reference): 15.1046
+Raw NASA S-Score (uncapped reference): 447.4216
+Number of test engines: 100
+============================================================
+Weighted TD(4) with gamma=0.995 and true_rul_weight=0.8 training completed for dataset FD003
+
+---- run_log_end ----

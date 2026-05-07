@@ -1,0 +1,68 @@
+Running TD(n) algorithm
+Using ENGINE-WISE split: Training engines: 80, Validation engines: 20
+Processed Train Data Shape (after split): (16973, 34, 15)
+Processed Train Targets Shape (after split): (16973, 34)
+Processed Val Data Shape (after split): (4847, 34, 15)
+Processed Val Targets Shape (after split): (4847, 34)
+Test Data Shape: (16596, 16)
+True RUL Shape: (100,)
+Using device: cuda
+Using device: cuda
+Epoch [1/20] TD Loss: 428.8983, Val RMSE: 30.1880
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Best Model Saved with RMSE: 30.1880 at epoch 1/20
+Epoch [2/20] TD Loss: 137.5723, Val RMSE: 28.3321
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Best Model Saved with RMSE: 28.3321 at epoch 2/20
+Epoch [3/20] TD Loss: 128.0638, Val RMSE: 30.7134
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [4/20] TD Loss: 115.0140, Val RMSE: 25.7897
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Best Model Saved with RMSE: 25.7897 at epoch 4/20
+Epoch [5/20] TD Loss: 104.0430, Val RMSE: 27.6008
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [6/20] TD Loss: 94.7298, Val RMSE: 31.5536
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [7/20] TD Loss: 87.3688, Val RMSE: 26.4613
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [8/20] TD Loss: 83.4190, Val RMSE: 27.3717
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [9/20] TD Loss: 75.8068, Val RMSE: 22.6507
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Best Model Saved with RMSE: 22.6507 at epoch 9/20
+Epoch [10/20] TD Loss: 74.9899, Val RMSE: 31.2705
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [11/20] TD Loss: 68.8468, Val RMSE: 27.0404
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [12/20] TD Loss: 64.9977, Val RMSE: 27.1379
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [13/20] TD Loss: 62.4426, Val RMSE: 28.6254
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [14/20] TD Loss: 61.0888, Val RMSE: 28.5622
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [15/20] TD Loss: 60.5252, Val RMSE: 22.9710
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [16/20] TD Loss: 58.9178, Val RMSE: 27.7122
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [17/20] TD Loss: 59.5337, Val RMSE: 32.3351
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [18/20] TD Loss: 55.4454, Val RMSE: 28.7605
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [19/20] TD Loss: 52.7658, Val RMSE: 29.6506
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Epoch [20/20] TD Loss: 51.8424, Val RMSE: 34.9965
+State counts - Terminal: 1200, Near-terminal: 67012, Normal: 16653
+Loaded best model with validation RMSE: 22.6507 from epoch 9/20
+
+============================================================
+LAST-WINDOW EVALUATION (Final Window Per Engine)
+============================================================
+Benchmark RUL cap/Rmax: 125
+Benchmark capped RMSE: 17.3559
+Benchmark capped S-Score: 376.6651
+Raw NASA RMSE (uncapped reference): 20.2027
+Raw NASA S-Score (uncapped reference): 563.1069
+Number of test engines: 100
+============================================================
+TD(4) with gamma=0.995 training completed for dataset FD003
+[0m

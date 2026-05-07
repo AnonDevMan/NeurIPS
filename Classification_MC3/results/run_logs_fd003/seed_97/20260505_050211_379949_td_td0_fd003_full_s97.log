@@ -1,0 +1,47 @@
+Running TD algorithm main()
+Using ENGINE-WISE split: Training engines: 80, Validation engines: 20
+Processed Train Data Shape (after split): (17517, 30, 15)
+Processed Train Targets Shape (after split): (17517, 30)
+Processed Val Data Shape (after split): (4303, 30, 15)
+Processed Val Targets Shape (after split): (4303, 30)
+Using device: cuda
+Using device: cuda
+Epoch [1/20] TD Loss: 3.9053, Val RMSE: 49.0438
+Best Model Saved with RMSE: 49.0438
+Epoch [2/20] TD Loss: 1.2771, Val RMSE: 44.7689
+Best Model Saved with RMSE: 44.7689
+Epoch [3/20] TD Loss: 12.2447, Val RMSE: 51.2808
+Epoch [4/20] TD Loss: 9.3497, Val RMSE: 48.6236
+Epoch [5/20] TD Loss: 1.8098, Val RMSE: 42.3642
+Best Model Saved with RMSE: 42.3642
+Epoch [6/20] TD Loss: 1.1167, Val RMSE: 33.1567
+Best Model Saved with RMSE: 33.1567
+Epoch [7/20] TD Loss: 2.9959, Val RMSE: 22.8058
+Best Model Saved with RMSE: 22.8058
+Epoch [8/20] TD Loss: 8.6422, Val RMSE: 27.3891
+Epoch [9/20] TD Loss: 13.6331, Val RMSE: 47.0065
+Epoch [10/20] TD Loss: 8.1749, Val RMSE: 40.7001
+Epoch [11/20] TD Loss: 1.0736, Val RMSE: 36.6849
+Epoch [12/20] TD Loss: 189.6467, Val RMSE: 81.9787
+Epoch [13/20] TD Loss: 324.3274, Val RMSE: 42.6325
+Epoch [14/20] TD Loss: 20.1949, Val RMSE: 46.6646
+Epoch [15/20] TD Loss: 9.2907, Val RMSE: 59.6522
+Epoch [16/20] TD Loss: 12.3796, Val RMSE: 59.1943
+Epoch [17/20] TD Loss: 14.5637, Val RMSE: 62.3218
+Epoch [18/20] TD Loss: 11.2056, Val RMSE: 128.6950
+Epoch [19/20] TD Loss: 37.1987, Val RMSE: 50.4793
+Epoch [20/20] TD Loss: 47.7671, Val RMSE: 52.4244
+Loaded best model with validation RMSE: 22.8058
+
+============================================================
+LAST-WINDOW EVALUATION (Final Window Per Engine)
+============================================================
+Benchmark RUL cap/Rmax: 125
+Benchmark capped RMSE: 20.1117
+Benchmark capped S-Score: 1240.1545
+Raw NASA RMSE (uncapped reference): 22.7709
+Raw NASA S-Score (uncapped reference): 2171.3745
+Number of test engines: 100
+============================================================
+TD(0) training completed for dataset FD003 with config: Namespace(dataset='FD003', window_size=30, gamma=0.995, epochs=20, batch_size=64, learning_rate=0.001, use_piecewise=True, full_traj_percentage=1.0, partial_traj_ratio=0.0, seed=97, model_dir='saved_models\\seed_97', rul_cap=125, engine_wise_split=True)
+[0m

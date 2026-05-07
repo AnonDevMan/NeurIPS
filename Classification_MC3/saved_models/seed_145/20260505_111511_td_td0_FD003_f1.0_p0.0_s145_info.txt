@@ -1,0 +1,90 @@
+best_epoch: 8
+total_epochs: 20
+best_val_rmse: 20.571763
+
+=== run_summary ===
+timestamp: 2026-05-05 11:16:50
+cwd: C:\Users\sarab\Documents\GitHub\TDRareEventPrediction\Classification_MC3
+script: td_algorithm_zero.py
+python: C:\Users\sarab\AppData\Local\Programs\Python\Python313\python.exe
+run_name: td_td0_fd003_full_s145
+params_path: results\run_logs_fd003\seed_145\20260505_111509_623486_td_td0_fd003_full_s145_params.txt
+args:
+  batch_size: 64
+  dataset: FD003
+  engine_wise_split: True
+  epochs: 20
+  full_traj_percentage: 1.0
+  gamma: 0.995
+  learning_rate: 0.001
+  model_dir: saved_models\seed_145
+  partial_traj_ratio: 0.0
+  rul_cap: 125
+  seed: 145
+  use_piecewise: True
+  window_size: 30
+true_weights:
+  true_rul_weight: N/A
+  true_class_weight: N/A
+metrics:
+  last_window_rmse: 19.636511664041333
+  last_window_rmse_raw: 21.287208204795125
+  last_window_s_score: 857.1006469726562
+  last_window_s_score_raw: 1012.1409301757812
+  num_engines: 100
+  rul_cap: 125
+extra:
+  model_name: 20260505_111511_td_td0_FD003_f1.0_p0.0_s145
+  dataset: FD003
+  rul_cap: 125
+  best_model_path: saved_models\seed_145\20260505_111511_td_td0_FD003_f1.0_p0.0_s145.pth
+run_log_path: results\run_logs_fd003\seed_145\20260505_111509_623486_td_td0_fd003_full_s145.log
+---- run_log_start ----
+Running TD algorithm main()
+Using ENGINE-WISE split: Training engines: 80, Validation engines: 20
+Processed Train Data Shape (after split): (16973, 30, 15)
+Processed Train Targets Shape (after split): (16973, 30)
+Processed Val Data Shape (after split): (4847, 30, 15)
+Processed Val Targets Shape (after split): (4847, 30)
+Using device: cuda
+Using device: cuda
+Epoch [1/20] TD Loss: 4.0338, Val RMSE: 48.7396
+Best Model Saved with RMSE: 48.7396
+Epoch [2/20] TD Loss: 2.4901, Val RMSE: 74.1956
+Epoch [3/20] TD Loss: 11.4618, Val RMSE: 82.2212
+Epoch [4/20] TD Loss: 2.0970, Val RMSE: 46.5984
+Best Model Saved with RMSE: 46.5984
+Epoch [5/20] TD Loss: 1.7645, Val RMSE: 132.7180
+Epoch [6/20] TD Loss: 9.9359, Val RMSE: 36.8639
+Best Model Saved with RMSE: 36.8639
+Epoch [7/20] TD Loss: 1.3406, Val RMSE: 21.0848
+Best Model Saved with RMSE: 21.0848
+Epoch [8/20] TD Loss: 4.7622, Val RMSE: 20.5718
+Best Model Saved with RMSE: 20.5718
+Epoch [9/20] TD Loss: 5.5784, Val RMSE: 44.8072
+Epoch [10/20] TD Loss: 7.0509, Val RMSE: 96.8700
+Epoch [11/20] TD Loss: 21.6547, Val RMSE: 53.6948
+Epoch [12/20] TD Loss: 19.1889, Val RMSE: 50.1690
+Epoch [13/20] TD Loss: 10.4815, Val RMSE: 22.1257
+Epoch [14/20] TD Loss: 18.6743, Val RMSE: 65.6897
+Epoch [15/20] TD Loss: 11.5337, Val RMSE: 62.5833
+Epoch [16/20] TD Loss: 9.9810, Val RMSE: 36.4747
+Epoch [17/20] TD Loss: 11.8165, Val RMSE: 45.0656
+Epoch [18/20] TD Loss: 11.8414, Val RMSE: 103.5623
+Epoch [19/20] TD Loss: 4378.7507, Val RMSE: 627.5518
+Epoch [20/20] TD Loss: 2123.2006, Val RMSE: 69.6338
+Loaded best model with validation RMSE: 20.5718
+
+============================================================
+LAST-WINDOW EVALUATION (Final Window Per Engine)
+============================================================
+Benchmark RUL cap/Rmax: 125
+Benchmark capped RMSE: 19.6365
+Benchmark capped S-Score: 857.1006
+Raw NASA RMSE (uncapped reference): 21.2872
+Raw NASA S-Score (uncapped reference): 1012.1409
+Number of test engines: 100
+============================================================
+TD(0) training completed for dataset FD003 with config: Namespace(dataset='FD003', window_size=30, gamma=0.995, epochs=20, batch_size=64, learning_rate=0.001, use_piecewise=True, full_traj_percentage=1.0, partial_traj_ratio=0.0, seed=145, model_dir='saved_models\\seed_145', rul_cap=125, engine_wise_split=True)
+
+---- run_log_end ----

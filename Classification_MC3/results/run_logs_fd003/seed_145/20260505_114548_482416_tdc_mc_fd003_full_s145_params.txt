@@ -1,0 +1,4 @@
+timestamp: 2026-05-05 11:45:48
+cwd: C:\Users\sarab\Documents\GitHub\TDRareEventPrediction\Classification_MC3
+command:
+C:\Users\sarab\AppData\Local\Programs\Python\Python313\python.exe TD and Classification\mc_algorithm - full labels.py --dataset FD003 --train_path ./Data/FD003-train_with_FMlabel.csv --test_path ./Data/FD003-test_with_FMlabel.csv --window_size 30 --epochs 20 --batch_size 64 --learning_rate 0.001 --use_piecewise --lambda_rul 1 --lambda_class 5000 --full_traj_percentage 1.0 --partial_traj_ratio 0.0 --seed 145 --rul_cap 125 --model_dir saved_models\seed_145

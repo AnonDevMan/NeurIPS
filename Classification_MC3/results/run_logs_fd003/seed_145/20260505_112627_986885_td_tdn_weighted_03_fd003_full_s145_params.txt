@@ -1,0 +1,4 @@
+timestamp: 2026-05-05 11:26:27
+cwd: C:\Users\sarab\Documents\GitHub\TDRareEventPrediction\Classification_MC3
+command:
+C:\Users\sarab\AppData\Local\Programs\Python\Python313\python.exe TD\tdn_weighted.py --dataset FD003 --n_steps 4 --window_size 30 --gamma 0.995 --true_rul_weight 0.3 --epochs 20 --batch_size 64 --learning_rate 0.001 --full_traj_percentage 1.0 --partial_traj_ratio 0.0 --seed 145 --engine_wise_split true --rul_cap 125 --model_dir saved_models\seed_145

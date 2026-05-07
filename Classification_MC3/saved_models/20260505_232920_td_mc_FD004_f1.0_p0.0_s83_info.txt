@@ -1,0 +1,34 @@
+best_epoch: 7\ntotal_epochs: 20\nbest_val_rmse: 23.222693\n
+=== run_summary ===
+timestamp: 2026-05-05 23:32:45
+cwd: C:\Users\sarab\Documents\GitHub\TDRareEventPrediction\Classification_MC3
+script: mc_algorithm.py
+python: C:\Users\sarab\AppData\Local\Programs\Python\Python313\python.exe
+args:
+  batch_size: 64
+  dataset: FD004
+  epochs: 20
+  full_traj_percentage: 1.0
+  lr: 0.001
+  model_dir: saved_models
+  num_experiments: 1
+  partial_traj_ratio: 0.0
+  rul_cap: 130
+  seed: 83
+  window_length: None
+true_weights:
+  true_rul_weight: N/A
+  true_class_weight: N/A
+metrics:
+  last_window_rmse: 28.060196609950232
+  last_window_rmse_raw: 36.739711437140805
+  last_window_s_score: 11865.404296875
+  last_window_s_score_raw: 36927.54179894838
+  num_engines: 248
+  rul_cap: 130
+extra:
+  model_name: 20260505_232920_td_mc_FD004_f1.0_p0.0_s83
+  dataset: FD004
+  seed: 83
+  rul_cap: 130
+  best_model_path: saved_models\20260505_232920_td_mc_FD004_f1.0_p0.0_s83.pth
